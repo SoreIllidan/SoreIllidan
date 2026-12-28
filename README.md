@@ -5,7 +5,7 @@
 Egresado de Ingeniería de Sistemas Computacionales. Desarrollo aplicaciones web, APIs, integraciones y sistemas empresariales con **Python / Odoo 19**, **C# / .NET**, **Angular** y **SQL / PostgreSQL**.
 
 <p>
-  <img src="./assets/upn-logo.png" height="28" align="absmiddle" alt="Universidad Privada del Norte" />
+  <img src="./assets/upn-icon.svg" height="32" align="absmiddle" alt="UPN" />
   &nbsp; <strong>Universidad Privada del Norte (UPN)</strong> — Ingeniería de Sistemas Computacionales
 </p>
 
