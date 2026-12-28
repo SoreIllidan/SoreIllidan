@@ -48,15 +48,5 @@
 ### Contacto
 
 <p>
-  <a href="mailto:dongosebastian@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="36" align="absmiddle" alt="Gmail" />
-  </a>
-  &nbsp;
-  <a href="mailto:dongosebastian@gmail.com"><strong>dongosebastian@gmail.com</strong></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/SoreIllidan">
-    <img src="https://skillicons.dev/icons?i=github" height="36" align="absmiddle" alt="GitHub" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/SoreIllidan"><strong>@SoreIllidan</strong></a>
+  <a href="mailto:dongosebastian@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" align="absmiddle" alt="Gmail" /></a>&nbsp;&nbsp;<a href="mailto:dongosebastian@gmail.com"><strong>dongosebastian@gmail.com</strong></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/SoreIllidan"><img src="https://skillicons.dev/icons?i=github" height="48" align="absmiddle" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://github.com/SoreIllidan"><strong>@SoreIllidan</strong></a>
 </p>
