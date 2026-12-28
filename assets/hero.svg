@@ -85,7 +85,7 @@
 
   <text x="502" y="106" class="key">backend</text>
   <text x="582" y="106" class="dim">:</text>
-  <text x="598" y="106" class="val">C# · .NET · REST APIs</text>
+  <text x="598" y="106" class="val">C# · .NET · Docker · APIs</text>
 
   <text x="502" y="136" class="key">frontend</text>
   <text x="582" y="136" class="dim">:</text>
