@@ -36,11 +36,11 @@
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,angular,html,java,cpp,postgres,git,github&perline=12" alt="Stack Tecnológico" />
+    <img src="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,angular,html,java,cpp,postgres,docker,git,github&perline=13" alt="Stack Tecnológico" />
   </a>
 </p>
 
-**Herramientas adicionales:** `Odoo 19` · `n8n` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude / Codex / DeepSeek`
+**Herramientas adicionales:** `Odoo 19` · `n8n` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude` · `Codex` · `DeepSeek` · `Gemini`
 
 ---
 
