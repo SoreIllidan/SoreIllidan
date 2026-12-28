@@ -24,8 +24,8 @@
     </td>
     <td valign="top" width="33%">
       <strong>Frontend & Automatización</strong><br/><br/>
-      Aplicaciones web SPA, automatización de reportes Word/Excel corporativos y análisis de datos.<br/><br/>
-      <code>Angular</code> <code>TypeScript</code> <code>Power BI</code>
+      Aplicaciones web SPA, automatización de flujos con n8n, reportes Word/Excel corporativos y análisis de datos.<br/><br/>
+      <code>Angular</code> <code>TypeScript</code> <code>n8n</code> <code>Power BI</code>
     </td>
   </tr>
 </table>
@@ -40,7 +40,7 @@
   </a>
 </p>
 
-**Herramientas adicionales:** `Odoo 19` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude / Codex / DeepSeek`
+**Herramientas adicionales:** `Odoo 19` · `n8n` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude / Codex / DeepSeek`
 
 ---
 
