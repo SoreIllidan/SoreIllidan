@@ -40,25 +40,6 @@ Egresado de **Ingeniería de Sistemas Computacionales** (Universidad Privada Del
 
 ---
 
-### 🚀 Experiencia & Proyectos Destacados
-
-#### 🏢 Ingeniero de Sistemas — Global Solutions Group Peru S.A.C. *(Abr 2026 – Nov 2026)*
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **Plataforma de Gestión Clínica** | Modernización de plataforma clínica para citas, triaje y consulta de pacientes con arquitectura modular y control de acceso por roles. | `Odoo 19` `Python` `JavaScript` `XML/QWeb` `PostgreSQL` |
-| **Portal de Distribuidores & Recetas Médicas** | Gestión integral de clientes, teleconsultas, digitalización y validación de vigencia de recetas, comprobantes y seguimiento de pedidos. | `Odoo 19` `Python` `JavaScript` `XML/QWeb` `PostgreSQL` |
-| **Sistema de Gestión SST — DATO Consultores** | Plataforma de Seguridad y Salud en el Trabajo con automatización de documentos Word/Excel corporativos y seguimiento de no conformidades. | `Odoo 19` `Python` `JavaScript` `PostgreSQL` |
-
-#### 🏢 Ingeniero de Sistemas — Payments Latam SAC *(Mar 2025 – Mar 2026)*
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **API Unificada Nubefact** | API intermedia para estandarizar la integración de facturación electrónica (Nubefact) consumida por múltiples sistemas de la empresa. | `C#` `.NET` `SQL` |
-| **Gestión de Almacenes de Cacao (CEA Latam)** | Sistema logístico y financiero para recepción, almacenamiento, control de inventarios, distribución y movimientos económicos. | `C#` `Angular` `SQL` |
-| **Sistema de Atención de Tickets** | Plataforma web para gestión y seguimiento de soporte técnico, reclamos y consultas de clientes de una pasarela de pagos. | `C#` `Angular` `SQL` |
-| **Sistema de Gestión de Actividades** | Aplicación web orientada a la planificación, organización y seguimiento operativo de empleados y áreas. | `C#` `Angular` `SQL` |
-
----
-
 ### 🛠️ Stack Tecnológico
 
 <p align="center">
