@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" fill="none">
+  <style>
+    .tab {
+      font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 12.5px;
+      fill: #8b949e;
+    }
+    .prompt {
+      font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 13.5px;
+      fill: #3fb950;
+      font-weight: 600;
+    }
+    .cmd {
+      font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 13.5px;
+      fill: #e6edf3;
+    }
+    .name {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 36px;
+      font-weight: 700;
+      fill: #f0f6fc;
+      letter-spacing: -0.6px;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-size: 15.5px;
+      font-weight: 400;
+      fill: #8b949e;
+    }
+    .key {
+      font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 13px;
+      fill: #79c0ff;
+    }
+    .val {
+      font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 13px;
+      fill: #c9d1d9;
+    }
+    .dim {
+      font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace;
+      font-size: 13px;
+      fill: #6e7681;
+    }
+    .cursor {
+      animation: blink 1.1s steps(2, start) infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- GitHub-native window container -->
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+
+  <!-- Top bar -->
+  <path d="M1 12.75 C1 6.26 6.26 1 12.75 1 H887.25 C893.74 1 899 6.26 899 12.75 V36 H1 V12.75 Z" fill="#161b22" />
+  <line x1="1" y1="36" x2="899" y2="36" stroke="#30363d" stroke-width="1" />
+
+  <!-- Window controls -->
+  <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56" />
+  <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e" />
+  <circle cx="58" cy="18.5" r="5.5" fill="#27c93f" />
+  <text x="450" y="22.5" text-anchor="middle" class="tab">soreillidan@lima — zsh</text>
+
+  <!-- Left column: identity -->
+  <text x="34" y="72" class="prompt">➜</text>
+  <text x="52" y="72" class="cmd">whoami</text>
+  <rect x="108" y="60" width="7.5" height="14" rx="1" fill="#3fb950" class="cursor" />
+
+  <text x="34" y="122" class="name">Sebastián Dongo</text>
+  <text x="34" y="150" class="role">Full Stack Developer · Ing. de Sistemas</text>
+  <text x="34" y="176" class="dim">Lima, Perú · @SoreIllidan</text>
+
+  <!-- Subtle vertical divider -->
+  <line x1="470" y1="56" x2="470" y2="192" stroke="#21262d" stroke-width="1.5" />
+
+  <!-- Right column: concise system readout -->
+  <text x="502" y="76" class="key">erp</text>
+  <text x="582" y="76" class="dim">:</text>
+  <text x="598" y="76" class="val">Odoo 19 · Python · QWeb</text>
+
+  <text x="502" y="106" class="key">backend</text>
+  <text x="582" y="106" class="dim">:</text>
+  <text x="598" y="106" class="val">C# · .NET · REST APIs</text>
+
+  <text x="502" y="136" class="key">frontend</text>
+  <text x="582" y="136" class="dim">:</text>
+  <text x="598" y="136" class="val">Angular · TypeScript · JS</text>
+
+  <text x="502" y="166" class="key">data</text>
+  <text x="582" y="166" class="dim">:</text>
+  <text x="598" y="166" class="val">PostgreSQL · SQL · Power BI</text>
+
+  <text x="502" y="196" class="key">focus</text>
+  <text x="582" y="196" class="dim">:</text>
+  <text x="598" y="196" class="val">Sistemas web y automatización</text>
+</svg>
