@@ -40,7 +40,16 @@
   </a>
 </p>
 
-**Herramientas adicionales:** `Odoo 19` · `n8n` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude` · `Codex` · `DeepSeek` · `Gemini`
+<p>
+  <img src="./assets/odoo-icon.svg" height="48" alt="Odoo 19" title="Odoo 19" />&nbsp;
+  <img src="./assets/n8n-icon.svg" height="48" alt="n8n" title="n8n" />&nbsp;
+  <img src="./assets/claude-icon.svg" height="48" alt="Claude" title="Claude" />&nbsp;
+  <img src="./assets/codex-icon.svg" height="48" alt="Codex" title="Codex" />&nbsp;
+  <img src="./assets/deepseek-icon.svg" height="48" alt="DeepSeek" title="DeepSeek" />&nbsp;
+  <img src="./assets/gemini-icon.svg" height="48" alt="Gemini" title="Gemini" />
+</p>
+
+**Otras herramientas:** `SQL Server` · `Power BI` · `Scrum` · `Bizagi`
 
 ---
 
