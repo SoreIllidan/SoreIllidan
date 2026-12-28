@@ -47,5 +47,5 @@
 ### Contacto
 
 <p>
-  <a href="mailto:dongosebastian@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" align="absmiddle" alt="Gmail" /></a>&nbsp;&nbsp;<a href="mailto:dongosebastian@gmail.com"><strong>dongosebastian@gmail.com</strong></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linkedin" height="48" align="absmiddle" alt="LinkedIn" />&nbsp;&nbsp;<strong>LinkedIn</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=discord" height="48" align="absmiddle" alt="Discord" />&nbsp;&nbsp;<strong>Discord</strong>
+  <a href="mailto:dongosebastian@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" align="absmiddle" alt="Gmail" /></a>&nbsp;&nbsp;<a href="mailto:dongosebastian@gmail.com"><strong>dongosebastian@gmail.com</strong></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://skillicons.dev/icons?i=linkedin" height="48" align="absmiddle" alt="LinkedIn" />&nbsp;&nbsp;<strong>LinkedIn</strong>
 </p>
