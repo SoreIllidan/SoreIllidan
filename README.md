@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f766e,100:10b981&height=210&section=header&text=Sebasti%C3%A1n%20Dongo&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Odoo%2019%20%7C%20.NET%20%26%20Angular&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Sebastián Dongo Header" />
+  <img src="./assets/header.svg" width="100%" alt="Sebastián Dongo — Full Stack Developer" />
 </p>
 
 <!-- Typing Effect -->
@@ -82,8 +82,8 @@ Egresado de **Ingeniería de Sistemas Computacionales** (Universidad Privada Del
 ### 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SoreIllidan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=10b981&icon_color=38bdf8&text_color=c9d1d9&count_private=true" alt="GitHub Stats" />
-  <img height="170em" src="https://streak-stats.demolab.com?user=SoreIllidan&theme=tokyonight&hide_border=true&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=38bdf8&sideLabels=c9d1d9" alt="GitHub Streak" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SoreIllidan&theme=tokyonight" alt="GitHub Stats" />
+  <img height="175em" src="https://streak-stats.demolab.com?user=SoreIllidan&theme=tokyonight&hide_border=true&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=38bdf8&sideLabels=c9d1d9" alt="GitHub Streak" />
 </p>
 
 ---
@@ -113,5 +113,5 @@ Egresado de **Ingeniería de Sistemas Computacionales** (Universidad Privada Del
 
 <!-- Animated Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0f766e,100:0d1117&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Sebastián Dongo Footer" />
 </p>
