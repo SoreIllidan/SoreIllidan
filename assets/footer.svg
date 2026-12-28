@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" fill="none">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#08241e" />
+      <stop offset="50%" stop-color="#0d1b22" />
+      <stop offset="100%" stop-color="#0a0f18" />
+    </linearGradient>
+    <linearGradient id="footerWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.32" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="100" rx="14" ry="14" />
+    </clipPath>
+  </defs>
+  <style>
+    .ftext {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 15px;
+      font-weight: 500;
+      fill: #94a3b8;
+      letter-spacing: 0.8px;
+    }
+    .fwave {
+      animation: fdrift 10s ease-in-out infinite alternate;
+    }
+    @keyframes fdrift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-35px); }
+    }
+  </style>
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="100" fill="url(#footerBg)" />
+    <path class="fwave" d="M-40,35 C220,75 460,5 720,45 C960,80 1100,20 1260,50 L1260,0 L-40,0 Z" fill="url(#footerWave)" />
+    <text x="600" y="68" text-anchor="middle" class="ftext">Construyendo software limpio, escalable y útil desde Lima, Perú</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="98.5" rx="13.5" ry="13.5" stroke="#10b981" stroke-opacity="0.2" stroke-width="1.5" />
+  </g>
+</svg>
