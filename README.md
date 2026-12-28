@@ -60,27 +60,6 @@ Egresado de **Ingeniería de Sistemas Computacionales** (Universidad Privada Del
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SoreIllidan&theme=tokyonight" alt="GitHub Stats" />
-  <img height="175em" src="https://streak-stats.demolab.com?user=SoreIllidan&theme=tokyonight&hide_border=true&background=0d1117&ring=10b981&fire=10b981&currStreakLabel=38bdf8&sideLabels=c9d1d9" alt="GitHub Streak" />
-</p>
-
----
-
-### 🐍 Actividad de Contribuciones
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SoreIllidan/SoreIllidan/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SoreIllidan/SoreIllidan/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SoreIllidan/SoreIllidan/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
----
-
 ### 📫 Conectemos
 
 <p align="center">
