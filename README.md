@@ -3,8 +3,7 @@
 </p>
 
 <p>
-  <img src="./assets/upn-icon.svg" height="32" align="absmiddle" alt="UPN" />
-  &nbsp; <strong>Universidad Privada del Norte (UPN)</strong> — Egresado de Ingeniería de Sistemas Computacionales
+  <img src="./assets/upn-icon.svg" height="48" align="absmiddle" alt="UPN" />&nbsp;&nbsp;<strong>Universidad Privada del Norte (UPN)</strong> — Egresado de Ingeniería de Sistemas Computacionales
 </p>
 
 ---
