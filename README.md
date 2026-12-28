@@ -1,21 +1,35 @@
-# Sebastián Dongo
-
-**Full Stack Developer** · Lima, Perú
-
-Egresado de Ingeniería de Sistemas Computacionales. Desarrollo aplicaciones web, APIs, integraciones y sistemas empresariales con **Python / Odoo 19**, **C# / .NET**, **Angular** y **SQL / PostgreSQL**.
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Sebastián Dongo — Full Stack Developer" />
+</p>
 
 <p>
   <img src="./assets/upn-icon.svg" height="32" align="absmiddle" alt="UPN" />
-  &nbsp; <strong>Universidad Privada del Norte (UPN)</strong> — Ingeniería de Sistemas Computacionales
+  &nbsp; <strong>Universidad Privada del Norte (UPN)</strong> — Egresado de Ingeniería de Sistemas Computacionales
 </p>
 
 ---
 
 ### En qué trabajo
 
-- **ERP & Sistemas empresariales:** Módulos a medida en **Odoo 19** (`Python`, `JavaScript`, `XML/QWeb`, `PostgreSQL`).
-- **Backend & APIs:** Desarrollo de servicios e integraciones en **C# / .NET** y **SQL** (facturación electrónica, gestión operativa y soporte).
-- **Frontend & Automatización:** Aplicaciones web con **Angular / TypeScript** y automatización de procesos y reportes.
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <strong>ERP & Odoo 19</strong><br/><br/>
+      Desarrollo de módulos a medida, portales web, control de acceso por roles y flujos empresariales.<br/><br/>
+      <code>Python</code> <code>JS</code> <code>XML/QWeb</code> <code>PostgreSQL</code>
+    </td>
+    <td valign="top" width="33%">
+      <strong>Backend & APIs</strong><br/><br/>
+      Servicios REST, integraciones de facturación electrónica (Nubefact), sistemas de soporte y gestión operativa.<br/><br/>
+      <code>C#</code> <code>.NET</code> <code>SQL Server</code>
+    </td>
+    <td valign="top" width="33%">
+      <strong>Frontend & Automatización</strong><br/><br/>
+      Aplicaciones web SPA, automatización de reportes Word/Excel corporativos y análisis de datos.<br/><br/>
+      <code>Angular</code> <code>TypeScript</code> <code>Power BI</code>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -27,11 +41,22 @@ Egresado de Ingeniería de Sistemas Computacionales. Desarrollo aplicaciones web
   </a>
 </p>
 
-**También uso:** `Odoo 19` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude / Codex / DeepSeek`
+**Herramientas adicionales:** `Odoo 19` · `SQL Server` · `Power BI` · `Scrum` · `Bizagi` · `Claude / Codex / DeepSeek`
 
 ---
 
 ### Contacto
 
-- **Correo:** [dongosebastian@gmail.com](mailto:dongosebastian@gmail.com)
-- **GitHub:** [@SoreIllidan](https://github.com/SoreIllidan)
+<p>
+  <a href="mailto:dongosebastian@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="36" align="absmiddle" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="mailto:dongosebastian@gmail.com"><strong>dongosebastian@gmail.com</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/SoreIllidan">
+    <img src="https://skillicons.dev/icons?i=github" height="36" align="absmiddle" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/SoreIllidan"><strong>@SoreIllidan</strong></a>
+</p>
