@@ -36,7 +36,7 @@
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,angular,html,java,cpp,postgres,git,github&perline=6" alt="Stack Tecnológico" />
+    <img src="https://skillicons.dev/icons?i=py,cs,dotnet,ts,js,angular,html,java,cpp,postgres,git,github&perline=12" alt="Stack Tecnológico" />
   </a>
 </p>
 
