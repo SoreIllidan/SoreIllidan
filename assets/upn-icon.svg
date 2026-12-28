@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none">
+  <!-- Squircle background matching skillicons.dev (rx=60) in official UPN yellow -->
+  <rect width="256" height="256" rx="60" fill="#FDB913" />
+  <!-- Official UPN twin upward-arrow isotipo -->
+  <path d="M96 52 H120 V204 H96 V94 L52 128 V96 L96 52 Z" fill="#0B0B0B" />
+  <path d="M160 52 H136 V204 H160 V94 L204 128 V96 L160 52 Z" fill="#0B0B0B" />
+</svg>
